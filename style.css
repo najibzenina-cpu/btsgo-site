@@ -1,0 +1,35 @@
+:root{--bg:#0B0F14;--p:#151B23;--ln:#222B36;--ink:#F2F5F7;--soft:#C9D1DA;--mut:#9AA6B2;--go:#2DD4BF;--mco:#2EE59D;--ndrc:#FACC15;--gpme:#3B82F6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--go)}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--ln)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:24px;letter-spacing:-.5px;text-decoration:none;color:var(--ink)}
+.logo span{color:var(--go)}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{color:var(--soft);text-decoration:none;font-size:15px}
+nav a:hover,nav a[aria-current]{color:var(--ink)}
+main{padding:40px 0 64px}
+h1{font-size:clamp(30px,6vw,46px);line-height:1.1;margin:0 0 16px;letter-spacing:-1px}
+h2{font-size:22px;margin:36px 0 10px}
+h3{font-size:18px;margin:22px 0 6px}
+p,li{color:var(--soft)}
+.lead{font-size:19px;max-width:640px}
+.cta{display:inline-block;margin:20px 0 6px;padding:14px 22px;border-radius:14px;background:var(--go);color:#062521;font-weight:700;text-decoration:none}
+.note{font-size:14px;color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:22px}
+.card{background:var(--p);border:1px solid var(--ln);border-radius:18px;padding:20px}
+.card h3{margin-top:0}
+.card ul{margin:8px 0 0;padding-left:18px}
+.tag{display:inline-block;font-weight:800;font-size:13px;padding:3px 10px;border-radius:99px;margin-bottom:10px;color:#0B0F14}
+.mco .tag{background:var(--mco)}.ndrc .tag{background:var(--ndrc)}.gpme .tag{background:var(--gpme)}
+.mco{border-top:4px solid var(--mco)}.ndrc{border-top:4px solid var(--ndrc)}.gpme{border-top:4px solid var(--gpme)}
+.todo{background:#2A1416;border:1px dashed #FF5D5D;color:#FFB3B3;padding:2px 6px;border-radius:6px}
+table{border-collapse:collapse;width:100%;margin:10px 0}
+th,td{text-align:left;border-bottom:1px solid var(--ln);padding:8px 6px;vertical-align:top;color:var(--soft);font-size:15px}
+th{color:var(--ink)}
+footer{border-top:1px solid var(--ln);padding:24px 0;font-size:14px;color:var(--mut)}
+footer a{color:var(--mut)}
+footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
